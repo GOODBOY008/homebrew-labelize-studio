@@ -1,9 +1,9 @@
 cask "labelize-studio" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "6a80566abe45c4b5b99dbb3fe99a1dae37e1782dd9bb73b2d6efcb741547fdde",
-         intel: "ea8c9180981bfc80f3afd8b4eca995282afe3a53bc20465f9a109820641654c5"
+  version "0.6.0"
+  sha256 arm:   "5570b2ada693f635bffce9760431d3dc69d1b70208ac023ec3aa2eeed7bcad03",
+         intel: "eddb1b7ccded51ac62784c3dadd9260f818685c92cc15d6e05019f3fe5972487"
 
   url "https://github.com/GOODBOY008/labelize-studio/releases/download/v#{version}/LabelizeStudio-#{version}-macos-#{arch}-release.pkg"
   name "Labelize Studio"
